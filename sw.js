@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ffxii-ue-treasure-enemy-20261220-mimic-ondore';
+const CACHE_NAME = 'ffxii-ue-treasure-enemy-20261222-mug-loot';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
